@@ -1,0 +1,3 @@
+﻿  Assembling project.asm...
+project.asm(4685): warning A6004: procedure argument or local not referenced : unused
+  coal_project.vcxproj -> C:\Users\hp\Desktop\Univerisity\Sem 5\coal lab\project\coal_project\Debug\coal_project.exe
